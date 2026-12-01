@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personajes - Los Caballeros del Zodiaco</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Bowlby+One+SC&family=Cinzel+Decorative:wght@700&family=Lora:wght@500;700&family=Montserrat:ital,wght@0,500;0,800;0,900;1,500;1,800;1,900&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="shortcut icon" href="img/logo-caballerosdz.jpg" type="image/x-icon">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a class="logo" href="index.html" title="Inicio">
+            <img src="img/logo-caballerosdz.jpg" alt="Logo Los Caballeros del Zodiaco">
+        </a>
+        <nav class="nav">
+            <a href="index.html">INICIO</a>
+            <a href="personajes.html" class="activo">PERSONAJES</a>
+            <a href="detalle.html">DETALLES</a>
+            <a href="categorias.html">CATEGORÍAS</a>
+        </nav>
+        <svg class="destello" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M50 0 L55 45 L100 50 L55 55 L50 100 L45 55 L0 50 L45 45 Z" fill="#fff"/>
+            <path d="M50 22 L53 47 L78 50 L53 53 L50 78 L47 53 L22 50 L47 47 Z" fill="#fff" transform="rotate(45 50 50)" opacity=".7"/>
+        </svg>
+    </header>
+
+    <main>
+        <h1 class="titulo-seccion recto">Personajes</h1>
+
+        <form id="formBusqueda" class="filtros">
+            <input type="text" id="buscador" placeholder="Buscar personaje...">
+            <button type="submit" class="boton">Buscar</button>
+            <a href="personajes.html" class="boton secundario">Ver todos</a>
+        </form>
+<p class="etiqueta-filtro" id="contadorResultados"></p>
+
+        <!-- Sol con rayos (ornamento del bosquejo) -->
+        <svg class="sol" viewBox="0 0 170 90" aria-hidden="true">
+            <g stroke="#f2c96a" stroke-width="2" stroke-linecap="round" fill="none">
+                <line x1="85" y1="2" x2="85" y2="44"/>
+                <line x1="60" y1="18" x2="74" y2="46"/><line x1="110" y1="18" x2="96" y2="46"/>
+                <line x1="40" y1="34" x2="66" y2="52"/><line x1="130" y1="34" x2="104" y2="52"/>
+                <line x1="20" y1="64" x2="150" y2="64"/>
+                <path d="M68 64 A17 17 0 0 1 102 64"/>
+                <path d="M76 64 A9 9 0 0 1 94 64"/>
+                <circle cx="85" cy="72" r="4"/>
+            </g>
+        </svg>
+
+        <div id="personajes"></div>
+    </main>
+
+    <footer class="pie">
+         <p>&copy;2026 Los Caballeros del Zodiaco · Todos los Derechos reservados</p>
+        <a class="link-creditos" href="creditos.html">Créditos</a>
+        <div class="logo-pie"><img src="img/logo-caballerosdz.jpg" alt=""></div>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
